@@ -78131,7 +78131,7 @@
     "name": "Warden of the Trigger",
     "imgUrl": "https://evolvecdb.org/img/BP19-044EN",
     "cost": 2,
-    "description": "[Fanfare] Look at the top card of your deck. If it\u0027s a Machina card, you may put into your EX area.\n[Action] [Engage]: Select an enemy follower on the field and destroy it. Activate only if there\u0027s a Machina follower on your field that costs at least 6.",
+    "description": "[Fanfare] Look at the top card of your deck. If it\u0027s a Machina card, you may put into your EX area.\r\n[Action] [Engage]: Select an enemy follower on the field and destroy it. Activate only if there\u0027s a Machina follower on your field that costs at least 6.",
     "atk": 3,
     "def": 2,
     "limitedToCount": 3,
